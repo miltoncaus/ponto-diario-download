@@ -15,8 +15,7 @@ Clique no link abaixo para baixar diretamente o programa para o seu computador (
 - Gera o texto e o print para abrir o chamado.
 - Se atualiza sozinho quando sai uma versão nova.
 
-## 🆕 Novidades da versão 1.8.9
+## 🆕 Novidades da versão 1.9.0
 
-- Exonerações e nomeações **anuladas** agora aparecem com o nome da pessoa.
-- Botão **⚠ aviso(s)** com os trechos e edições que precisam de conferência.
-- Ao abrir, mostra **todas as edições do dia**, incluindo a EXTRA.
+- Exonerações anuladas: o programa identifica melhor de quem é a exoneração e mostra a portaria que anulou
+- A aba Logs mostra quando o disparo automático não conseguiu identificar um trecho do Diário, e os e-mails de exoneração anulada
