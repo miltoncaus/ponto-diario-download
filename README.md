@@ -15,7 +15,7 @@ Clique no link abaixo para baixar diretamente o programa para o seu computador (
 - Gera o texto e o print para abrir o chamado.
 - Se atualiza sozinho quando sai uma versão nova.
 
-## 🆕 Novidades da versão 1.9.0
+## 🆕 Novidades da versão 1.9.1
 
-- Exonerações anuladas: o programa identifica melhor de quem é a exoneração e mostra a portaria que anulou
-- A aba Logs mostra quando o disparo automático não conseguiu identificar um trecho do Diário, e os e-mails de exoneração anulada
+- O envio automático de e-mails deixou de existir neste programa e fica somente no robô do servidor
+- Nenhum e-mail sai mais sozinho: ele só é enviado quando você usa o botão Exportar para...
